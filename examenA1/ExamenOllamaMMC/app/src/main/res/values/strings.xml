@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ExamenOllamaMMC</string>
+    <string name="title_activity_ollama_client">OllamaClient</string>
+    <string name="title_activity_ollama_view_model">OllamaViewModel</string>
+</resources>
