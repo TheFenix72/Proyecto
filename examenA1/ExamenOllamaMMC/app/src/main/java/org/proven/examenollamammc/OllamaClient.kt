@@ -10,7 +10,7 @@ import java.net.HttpURLConnection
 import java.net.URL
 
 class OllamaClient(
-    // Emulador/Dispositivo con 'adb reverse tcp:11434 tcp:11434': "http://127.0.0.1:11434" o "http://10.0.2.2:11434"
+    // Con 'adb reverse tcp:11434 tcp:11434' en el emulador o dispositivo, 127.0.0.1 conecta directamente al Ollama del host
     private val baseUrl: String = "http://127.0.0.1:11434",
     private val model: String = "qwen2.5:latest"
 ) {
